@@ -3,7 +3,7 @@ package com.example.uber_clone.entity;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
-import com.example.uber_clone.enums.BookingStatus;
+
 
 import jakarta.persistence.*;
 
