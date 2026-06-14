@@ -1,10 +1,14 @@
 package com.example.uber_clone.service.impl;
 
 
+import java.math.BigDecimal;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.Optional;
 
 import org.springframework.stereotype.Service;
+import org.springframework.data.redis.core.StringRedisTemplate;
 
 
 import com.example.uber_clone.dto.DriverRequest;
@@ -28,6 +32,7 @@ public class DriverServiceImpl implements DriverService {
     
     private final DriverRepository driverRepository;
     private final DriverMapper driverMapper;
+    private final StringRedisTemplate stringRedisTemplate;
 
    
 
@@ -109,6 +114,7 @@ public class DriverServiceImpl implements DriverService {
         }
         driverRepository.deleteById(id);
     }
+
 
    
 }

@@ -1,5 +1,6 @@
 package com.example.uber_clone.entity;
 
+import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 import jakarta.persistence.* ;
@@ -49,6 +50,9 @@ public class Driver {
 
     @Column(nullable = false)
     private LocalDateTime updatedAt;
+
+    private BigDecimal currentLatitude;
+    private BigDecimal currentLongitude;
 
     @PrePersist
     protected void onCreate() {
